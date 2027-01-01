@@ -1,0 +1,13 @@
+{
+  "codes": [
+    "600410.SH",
+    "588170.SH"
+  ],
+  "follow": "ths_hour",
+  "follow_n": 8,
+  "fundflow": false,
+  "history_minutes": 20,
+  "interval": 3.0,
+  "port": 8899,
+  "token": ""
+}
